@@ -67,3 +67,8 @@ xcodebuild -project sample-macos-app.xcodeproj \
 ```
 
 The app is at `build/Build/Products/Debug/sample-macos-app.app`.
+
+## Docs
+
+See [Build a Mac app and run it on a macOS instance](https://docs.limrun.com/macos/build-mac-app)
+in the Limrun docs.
